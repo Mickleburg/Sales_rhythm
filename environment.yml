@@ -1,0 +1,15 @@
+name: qty-forecast
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - plotly
+  - scikit-learn
+  - pyarrow
+  - jupyterlab
+  - ipykernel
+  - catboost
